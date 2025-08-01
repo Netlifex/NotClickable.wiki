@@ -10,8 +10,8 @@ In ENGILSH:
 
 ## 📥 Installation
 
-1. Install [[Minecraft Forge 1.20.1](https://files.minecraftforge.net/net/minecraftforge/forge/)](https://files.minecraftforge.net/net/minecraftforge/forge/)
-2. Download the latest `notclickable-x.y.z.jar` from [[Releases](https://github.com/yourname/NotClickable/releases)](https://github.com/Netlifex/NotClickable/releases)
+1. Install [Minecraft Forge 1.20.1](https://files.minecraftforge.net/net/minecraftforge/forge/)(https://files.minecraftforge.net/net/minecraftforge/forge/)
+2. Download the latest `notclickable-x.y.z.jar` from [Releases](https://github.com/yourname/NotClickable/releases)(https://github.com/Netlifex/NotClickable/releases)
 3. Drop it into your `mods/` folder
 4. Launch the game
 
@@ -96,8 +96,8 @@ Planned configuration options:
 
 ## 📥 Установка
 
-1. Установите [[Minecraft Forge 1.20.1](https://files.minecraftforge.net/net/minecraftforge/forge/)](https://files.minecraftforge.net/net/minecraftforge/forge/)
-2. Скачайте последнюю версию `notclickable-x.y.z.jar` с [[Releases](https://github.com/yourname/NotClickable/releases)](https://github.com/yourname/NotClickable/releases)
+1. Установите [Minecraft Forge 1.20.1](https://files.minecraftforge.net/net/minecraftforge/forge/)
+2. Скачайте последнюю версию `notclickable-x.y.z.jar` с [Releases](https://github.com/yourname/NotClickable/releases)(https://github.com/yourname/NotClickable/releases)
 3. Поместите `.jar` в папку `mods/`
 4. Запустите игру
 
